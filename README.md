@@ -1,33 +1,81 @@
-## Hello! 👋
-I am a Full-Stack Software Engineer with a background in C#, .NET, React, and Javascript. Experienced in backend systems, CI/CD, AI-integrated systems, and agile team delivery. A collaborative problem solver who communicates clearly across disciplines, adapts quickly to shifting priorities, and thrives in fast-paced, innovation-driven environments. 
+# 👋 Hi, I'm Sukhada Chiplunkar
 
+📍 San Jose, CA  
+📧 chipsukh@gmail.com | 📞 513-238-1469  
+🔗 [Portfolio](https://sukhuchiku.github.io/SukhadaChiplunkar/) | [LinkedIn](https://www.linkedin.com/in/sukhada-chiplunkar/)
 
-##SKILLS AND CERTIFICATIONS
-Frontend: React, Redux, TypeScript, JavaScript (ES6+), HTML5, CSS3, Material UI, Bootstrap, Razor Pages, Blazor
-Backend & APIs: .NET Core, .NET Framework, C#, ASP.NET Core (Web API, MVC), Node.js, Express, Minimal APIs
-.NET Development: Entity Framework, ADO.NET, LINQ, WCF, Web Services (SOAP), WinForms, WPF
-Databases: SQL Server (T-SQL), PostgreSQL
-Cloud/DevOps: AWS (EC2, ECS Fargate, RDS, ECR, Bedrock), Docker, GitHub Actions, Azure DevOps, TFS, Git
-AI/ML Tools: OpenAI, Claude, GitHub Copilot, AWS Bedrock, Microsoft Presidio, MCP
-Tools: Visual Studio, VS Code, Jupyter Notebook, Git, GitHub, SonarQube, Veracode
-Methodologies: Agile (Scrum), CI/CD
-Concepts: RESTful APIs, Microservices, OAuth 2.0, JWT, JSON, XML, HIPAA-compliant systems
-Certifications: Microsoft C# (70-483), Certified ScrumMaster (CSM) by Scrum Alliance
+---
 
+## 💡 About Me
+Full-Stack Software Engineer with experience in **.NET, React, and AI-integrated systems**.  
+I specialize in building scalable backend systems, modern web apps, and intelligent workflows using AI.
 
+I enjoy solving real-world problems, especially in **healthcare, cloud, and automation systems**.
 
+---
 
-<!--
-**SukhuChiku/SukhuChiku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
 
-Here are some ideas to get you started:
+### 💻 Frontend
+React • Redux • TypeScript • JavaScript • HTML • CSS • Material UI • Bootstrap
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚙️ Backend
+.NET Core • C# • ASP.NET • Node.js • Express • REST APIs
+
+### 🗄️ Databases
+SQL Server • PostgreSQL
+
+### ☁️ Cloud & DevOps
+AWS (EC2, ECS, RDS, ECR, Bedrock) • Docker • GitHub Actions • Azure DevOps
+
+### 🤖 AI / ML
+OpenAI • Claude • MCP • Microsoft Presidio
+
+---
+
+## 🚀 Featured Work
+
+### 🧠 AI Supply Chain Chatbot
+- Built agentic AI system using **Claude + MCP**
+- Automated inventory monitoring workflows
+- Reduced manual tracking effort significantly
+
+### 🏥 Healthcare Platform Modernization
+- Migrated legacy systems → modern stack
+- Improved engagement by **20%**
+- Implemented **OAuth 2.0 + MFA** for secure access
+
+### ⚡ CI/CD Optimization
+- Reduced deployment time by **60%**
+- Migrated pipelines to Docker + GitHub workflows
+
+---
+
+## 🧪 Startup Project
+Building a full-stack platform using:
+- .NET + React/Redux
+- PostgreSQL
+- AWS ECS Fargate (Dockerized)
+
+👉 First version deployed & live infra setup complete
+
+---
+
+## 📈 Impact Highlights
+- 💰 Saved ~$140K annually through optimization
+- ⚡ 60% faster deployments
+- 🛡️ 50% reduction in security vulnerabilities
+- 🚀 40% faster development cycles
+
+---
+
+## 📜 Certifications
+- Microsoft C# (70-483)
+- Certified ScrumMaster (CSM)
+
+---
+
+## 🤝 Let's Connect
+I'm always open to interesting opportunities and collaborations!
+
+👉 Reach out via email - chipsukh@gmail.com
